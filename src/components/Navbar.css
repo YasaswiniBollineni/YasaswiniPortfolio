@@ -1,0 +1,166 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #e5e7eb;
+  z-index: 1000;
+  padding: 1rem 0;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-left: 1rem;
+}
+
+.nav-logo {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #3b82f6;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.nav-logo:hover {
+  color: #2563eb;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin-left: auto;
+}
+
+.nav-link {
+  background: none;
+  border: none;
+  color: #6b7280;
+  font-weight: 700;
+  transition: color 0.3s ease;
+  position: relative;
+  cursor: pointer;
+  font-size: 1.125rem;
+}
+
+.nav-link:hover {
+  color: #3b82f6;
+}
+
+.nav-link.active {
+  color: #3b82f6;
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #3b82f6;
+}
+
+.nav-toggle {
+  display: none;
+  cursor: pointer;
+  color: #374151;
+}
+
+.theme-toggle {
+  background: none;
+  border: 1px solid #e5e7eb;
+  color: #374151;
+  padding: 6px;
+  border-radius: 9999px;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: #f3f4f6;
+}
+
+/* Dark mode styles */
+body.dark .navbar {
+  background-color: rgba(17, 24, 39, 0.85);
+  border-bottom-color: #334155;
+}
+
+body.dark .nav-logo {
+  color: #60a5fa;
+}
+
+body.dark .nav-logo:hover {
+  color: #3b82f6;
+}
+
+body.dark .nav-link {
+  color: #cbd5e1;
+}
+
+body.dark .nav-link:hover,
+body.dark .nav-link.active {
+  color: #93c5fd;
+}
+
+body.dark .nav-link.active::after {
+  background-color: #60a5fa;
+}
+
+body.dark .nav-toggle,
+body.dark .theme-toggle {
+  color: #e5e7eb;
+  border-color: #334155;
+}
+
+body.dark .theme-toggle:hover {
+  background: #1f2937;
+}
+
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: block;
+  }
+  
+  .nav-menu {
+    position: fixed;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 80px);
+    background-color: white;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 2rem;
+    gap: 1.5rem;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+  }
+  
+  .nav-menu.active {
+    transform: translateX(0);
+  }
+
+  body.dark .nav-menu {
+    background-color: #0b1220;
+  }
+  
+  .nav-link {
+    font-size: 1.2rem;
+  }
+}

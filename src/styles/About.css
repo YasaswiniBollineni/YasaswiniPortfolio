@@ -1,0 +1,104 @@
+.about {
+  padding: 2rem 0;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.about-image {
+  position: sticky;
+  top: 100px;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px -5px rgba(0, 0, 0, 0.15);
+  border: 4px solid #3b82f6;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.about-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  height: 80vh;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 30px -5px rgba(0, 0, 0, 0.6);
+}
+
+.about-text p {
+  margin-bottom: 1.5rem;
+  color: #4b5563;
+}
+
+.about-text strong {
+  color: #1f2937;
+  font-weight: 600;
+}
+
+/* Dark mode styles for About Me content */
+body.dark .about-text p {
+  color: #e5e7eb;
+}
+
+body.dark .about-text strong {
+  color: #e5e7eb;
+}
+
+/* Dark mode for about-text background */
+body.dark .about-text {
+  background-color: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 30px -5px rgba(0, 0, 0, 0.6);
+}
+
+.about-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.about-actions .btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 12px 24px;
+}
+
+@media (max-width: 768px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+  
+  .about-image {
+    position: static;
+  }
+  
+  .about-text {
+    text-align: left;
+  }
+  
+  .about-actions {
+    flex-direction: column;
+  }
+}

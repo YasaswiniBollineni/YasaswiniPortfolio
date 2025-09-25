@@ -1,0 +1,43 @@
+.certificate-card {
+  padding: 0;
+  overflow: hidden;
+  text-align: center;
+}
+
+.certificate-image {
+  height: 250px;
+  overflow: hidden;
+  background: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.certificate-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 1rem;
+}
+
+.certificate-content {
+  padding: 1rem;
+}
+
+.certificate-content h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.issuer {
+  color: #3b82f6;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.date {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
